@@ -1,0 +1,45 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environment files (keep .env.example)
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Data (optional - remove if you want to include sample data)
+# data/*.csv
+
+# Model files (large files - optional)
+# models/lstm/*.h5
+# models/lstm/*.pkl
+# models/prophet/*.pkl
